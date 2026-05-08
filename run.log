@@ -1,0 +1,6 @@
+2026-05-08 17:59:24,982 - INFO - Job started
+2026-05-08 17:59:24,982 - INFO - Config loaded and validated: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-05-08 17:59:24,993 - INFO - Loaded and validated 10000 rows
+2026-05-08 17:59:24,993 - INFO - Computed rolling mean (window=5)
+2026-05-08 17:59:24,994 - INFO - Generated binary signals
+2026-05-08 17:59:24,994 - INFO - Job completed successfully. Status: success
