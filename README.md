@@ -2,24 +2,6 @@
 
 This repository contains a minimal MLOps-style batch job that demonstrates reproducibility, observability, and deployment readiness. It processes financial OHLCV data to generate signals based on a rolling mean strategy.
 
----
-
-## Features
-
-- **Reproducibility**  
-  Deterministic runs using a configurable seed and YAML-based parameters.
-
-- **Observability**  
-  Detailed Python logging and machine-readable metrics (`metrics.json`).
-
-- **Robustness**  
-  Validation for missing files, empty datasets, and malformed CSVs.
-
-- **Dockerized**  
-  Fully containerized for one-command execution.
-
----
-
 ## Local Run Instructions
 
 ### 1. Environment Setup
